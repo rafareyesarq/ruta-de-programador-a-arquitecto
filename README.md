@@ -74,6 +74,7 @@ Aquí el código deja de ser ejercicio y empieza a resolver algo de un negocio.
 - [role-person-permissions](https://github.com/rafareyesarq/role-person-permissions): roles y permisos
 - [flowable-example](https://github.com/rafareyesarq/flowable-example): un motor de procesos en Java
 - [archunit-arquitectura-lab](https://github.com/rafareyesarq/archunit-arquitectura-lab): convertir decisiones de arquitectura en tests
+- [openl-arquitectura-lab](https://github.com/rafareyesarq/openl-arquitectura-lab): analizar y documentar la arquitectura de un motor de reglas
 - Herramientas: [Java-AO-Toolkit](https://github.com/rafareyesarq/Java-AO-Toolkit) · [java-framework-a-o](https://github.com/rafareyesarq/java-framework-a-o) · [java-whtools](https://github.com/rafareyesarq/java-whtools)
 
 ---
@@ -88,6 +89,7 @@ Un programa que solo corre en tu computador no le sirve a nadie más. Docker res
 4. Bases de datos: [docker-mysql-image](https://github.com/rafareyesarq/docker-mysql-image) · [docker-postgres-image](https://github.com/rafareyesarq/docker-postgres-image)
 5. Por lenguaje: [Docker-Python](https://github.com/rafareyesarq/Docker-Python) · [Docker-Java](https://github.com/rafareyesarq/Docker-Java) · [Docker-Nodejs](https://github.com/rafareyesarq/Docker-Nodejs) · [Docker-Go](https://github.com/rafareyesarq/Docker-Go) · [Docker-C-Microservice](https://github.com/rafareyesarq/Docker-C-Microservice)
 6. Casos completos: [docker-graphql](https://github.com/rafareyesarq/docker-graphql) · [SFTPgo](https://github.com/rafareyesarq/SFTPgo)
+7. El siguiente paso: [docker-arquitectura](https://github.com/rafareyesarq/docker-arquitectura), una ruta de 9 proyectos para tomar decisiones de arquitectura con contenedores
 
 ---
 
