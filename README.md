@@ -89,7 +89,7 @@ Un programa que solo corre en tu computador no le sirve a nadie más. Docker res
 3. Servidores web: [Docker-apache](https://github.com/rafareyesarq/Docker-apache) · [docker-sitio-web-inmutable](https://github.com/rafareyesarq/docker-sitio-web-inmutable) (nginx)
 4. Bases de datos: [docker-mysql-image](https://github.com/rafareyesarq/docker-mysql-image) · [docker-postgres-image](https://github.com/rafareyesarq/docker-postgres-image)
 5. Por lenguaje: [Docker-Python](https://github.com/rafareyesarq/Docker-Python) · [Docker-Java](https://github.com/rafareyesarq/Docker-Java) · [Docker-Nodejs](https://github.com/rafareyesarq/Docker-Nodejs) · [Docker-Go](https://github.com/rafareyesarq/Docker-Go) · [Docker-C-Microservice](https://github.com/rafareyesarq/Docker-C-Microservice)
-6. Casos completos: [docker-graphql](https://github.com/rafareyesarq/docker-graphql) · [SFTPgo](https://github.com/rafareyesarq/SFTPgo)
+6. Caso completo: [docker-graphql](https://github.com/rafareyesarq/docker-graphql)
 7. El siguiente paso: [docker-arquitectura](https://github.com/rafareyesarq/docker-arquitectura), una ruta de 9 proyectos para tomar decisiones de arquitectura con contenedores
 
 ---
