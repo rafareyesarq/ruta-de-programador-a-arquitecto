@@ -74,6 +74,7 @@ Aquí el código deja de ser ejercicio y empieza a resolver algo de un negocio.
 - [role-person-permissions](https://github.com/rafareyesarq/role-person-permissions): roles y permisos
 - [flowable-example](https://github.com/rafareyesarq/flowable-example): un motor de procesos en Java
 - [archunit-arquitectura-lab](https://github.com/rafareyesarq/archunit-arquitectura-lab): convertir decisiones de arquitectura en tests
+- [spring-boot-arquitectura-lab](https://github.com/rafareyesarq/spring-boot-arquitectura-lab): una API antes y después de separarla en capas
 - [openl-arquitectura-lab](https://github.com/rafareyesarq/openl-arquitectura-lab): analizar y documentar la arquitectura de un motor de reglas
 - Herramientas: [Java-AO-Toolkit](https://github.com/rafareyesarq/Java-AO-Toolkit) · [java-framework-a-o](https://github.com/rafareyesarq/java-framework-a-o) · [java-whtools](https://github.com/rafareyesarq/java-whtools)
 
