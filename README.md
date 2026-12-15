@@ -73,6 +73,7 @@ Aquí el código deja de ser ejercicio y empieza a resolver algo de un negocio.
 - [BusinessRules](https://github.com/rafareyesarq/BusinessRules) y [Java-GestorDeReglas](https://github.com/rafareyesarq/Java-GestorDeReglas): sacar las reglas del negocio del código
 - [role-person-permissions](https://github.com/rafareyesarq/role-person-permissions): roles y permisos
 - [flowable-example](https://github.com/rafareyesarq/flowable-example): un motor de procesos en Java
+- [archunit-arquitectura-lab](https://github.com/rafareyesarq/archunit-arquitectura-lab): convertir decisiones de arquitectura en tests
 - Herramientas: [Java-AO-Toolkit](https://github.com/rafareyesarq/Java-AO-Toolkit) · [java-framework-a-o](https://github.com/rafareyesarq/java-framework-a-o) · [java-whtools](https://github.com/rafareyesarq/java-whtools)
 
 ---
