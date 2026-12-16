@@ -2,7 +2,7 @@
 
 > Primero el valor, después el diagrama.
 
-Este repo es un mapa. Reúne en orden más de 150 ejemplos que escribí mientras aprendía y enseñaba: desde el primer `for` en C hasta modelar los procesos de un negocio. Todo está en español y es libre de usar.
+Este repo es un mapa. Reúne en orden más de 150 repos que escribí o recopilé mientras aprendía y enseñaba: desde el primer `for` en C hasta modelar los procesos de un negocio. Cuando el código es de otra persona, el repo lo dice y le da el crédito a su autor. Todo está en español. Antes de reutilizar algo, revisa la licencia de cada repo.
 
 Si estás empezando, sigue las etapas en orden. Si ya programas, salta a la que necesites.
 
